@@ -144,25 +144,15 @@ main:
 
 ## Step 1
 
-以下のサイトへアクセスする。
+以下のURLへアクセスする。
 
-https://replit.com/
-
-Googleアカウント等でログインする。
+https://godbolt.org/
 
 ---
 
 ## Step 2
 
-「Create Repl」を選択する。
-
-言語として
-
-```text
-Python
-```
-
-を選択する。
+「Python」を選択する。
 
 ---
 
@@ -207,15 +197,9 @@ Hello Python
 
 ## Step 1
 
-Replitで新しいプロジェクトを作成する。
+以下のURLへアクセスし、「Java」を選択する。
 
-言語
-
-```text
-Java
-```
-
-を選択する。
+https://godbolt.org/
 
 ---
 
@@ -258,15 +242,9 @@ public class Main {
 
 ## Step 1
 
-Replitで新しいプロジェクトを作成する。
+以下のURLへアクセスし、「javascript(Node)」を選択する。
 
-言語
-
-```text
-Node.js
-```
-
-を選択する。
+https://www.onlinegdb.com/
 
 ---
 
